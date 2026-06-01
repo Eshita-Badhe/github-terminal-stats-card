@@ -1,0 +1,24 @@
+{
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "name": "github-terminal-stats-card",
+  "version": "1.0.0",
+  "description": "A terminal-inspired GitHub statistics card that presents developer activity in a clean dashboard format. The card displays key contribution metrics such as commits, pull requests, stars, contribution score, and contributor status, styled to resemble a modern terminal window.",
+  "main": "server.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.16.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
